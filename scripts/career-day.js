@@ -126,32 +126,17 @@ function isInsideArea(position, area) {
 
 function countPlayersInArea(area) {
 
-    const playerIds = new Set();
-    const players = Array.from(WA.players.list());
+    let count = 0;
 
-    console.log("[CareerDay] Meeting area:", area);
-    console.log("[CareerDay] Tracked players:", players.length);
+    for (const player of WA.players.list()) {
 
-    for (const player of players) {
-
-        const inside = isInsideArea(player.position, area);
-
-        console.log("[CareerDay] Player:", {
-            id: player.id,
-            position: player.position,
-            insideMeetingArea: inside
-        });
-
-        if (inside) {
-            playerIds.add(player.id);
+        if (isInsideArea(player.position, area)) {
+            count++;
         }
     }
 
-    console.log("[CareerDay] Count result:", playerIds.size);
-
-    return playerIds.size;
+    return count;
 }
-
 
 
 // ==========================================

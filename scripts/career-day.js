@@ -123,23 +123,16 @@ function isInsideArea(position, area) {
 // 4. ПІДРАХУНОК ЛЮДЕЙ У ЗОНІ
 // ==========================================
 
-function countPlayersInArea(area) {
-
-    const playerIds = new Set();
 
 function countPlayersInArea(area) {
 
     const playerIds = new Set();
-    const players = WA.players.list();
+    const players = Array.from(WA.players.list());
 
     console.log("[CareerDay] Meeting area:", area);
     console.log("[CareerDay] Tracked players:", players.length);
 
     for (const player of players) {
-
-        if (!player.position) {
-            continue;
-        }
 
         const inside = isInsideArea(player.position, area);
 
@@ -154,9 +147,11 @@ function countPlayersInArea(area) {
         }
     }
 
+    console.log("[CareerDay] Count result:", playerIds.size);
+
     return playerIds.size;
 }
-}
+
 
 
 // ==========================================

@@ -25,6 +25,7 @@
 }
 
 
+
 /* ==========================================
    2. ЗАГАЛЬНІ НАЛАШТУВАННЯ
    ========================================== */
@@ -49,7 +50,7 @@ body {
 
 body {
     overflow: hidden;
-    background: rgba(10, 14, 20, 0.55);
+    background: transparent;
 }
 
 /* Гарантуємо приховування неактивних елементів */
@@ -70,11 +71,10 @@ body {
     left: 0;
     right: 0;
 
-    width: 100%;
-    max-width: none;
+    width: min(92vw, 760px);
     max-height: 100%;
 
-    margin: 0;
+    margin: 0 auto;
 
     padding: 24px 32px 28px;
 
@@ -90,7 +90,7 @@ body {
 
     overflow-y: auto;
 
-    animation: slide-up 0.25s ease-out;
+    animation: slide-up 0.15s ease-out;
 }
 
 
@@ -239,14 +239,15 @@ body {
 
 .button-container {
     display: flex;
-
-    flex-direction: column;
-
+    flex-direction: row;
     width: 100%;
-
     gap: 14px;
 }
 
+.primary-button,
+.secondary-button {
+    flex: 1 1 0;
+}
 
 /* Загальні властивості кнопок */
 
@@ -461,27 +462,53 @@ button:focus-visible {
    13. АДАПТАЦІЯ ПІД НОУТБУКИ
    ========================================== */
 
-@media (max-width: 1200px) {
+@media (max-width: 768px) {
 
     .modal-container {
-        padding: 20px 24px 24px;
+        padding: 16px 20px 20px;
+        border-radius: 14px 14px 0 0;
     }
 
     .event-name {
-        font-size: 18px;
+        font-size: 16px;
+    }
+
+    .header-divider {
+        margin: 12px 0 16px;
+    }
+
+    .status-text {
+        font-size: 15px;
+    }
+
+    .status-indicator {
+        width: 10px;
+        height: 10px;
     }
 
     .message-title {
-        font-size: 24px;
+        font-size: 21px;
     }
 
     .message-description {
-        font-size: 17px;
+        font-size: 15px;
+        margin-bottom: 20px;
     }
 
     .primary-button,
     .secondary-button {
-        font-size: 16px;
+        min-height: 44px;
+        font-size: 15px;
+        border-radius: 10px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .video-title {
+        font-size: 18px;
     }
 }
 

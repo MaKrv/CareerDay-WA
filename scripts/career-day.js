@@ -9,13 +9,13 @@
 // ==========================================
 
 // Інтервал перевірки зайнятості (мс).
-const CHECK_INTERVAL = 500;
+const CHECK_INTERVAL = 100;
 
 // Інтервал перевірки стану плашки (мс).
 const PANEL_CHECK_INTERVAL = 500;
 
 // Мінімальний час підтвердження зайнятості.
-const BUSY_CONFIRMATION_TIME = 500;
+const BUSY_CONFIRMATION_TIME = 0;
 
 // Шляхи до файлів.
 let companiesUrl;

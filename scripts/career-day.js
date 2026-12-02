@@ -127,20 +127,35 @@ function countPlayersInArea(area) {
 
     const playerIds = new Set();
 
-    for (const player of WA.players.list()) {
+function countPlayersInArea(area) {
+
+    const playerIds = new Set();
+    const players = WA.players.list();
+
+    console.log("[CareerDay] Meeting area:", area);
+    console.log("[CareerDay] Tracked players:", players.length);
+
+    for (const player of players) {
 
         if (!player.position) {
-
             continue;
         }
 
-        if (isInsideArea(player.position, area)) {
+        const inside = isInsideArea(player.position, area);
 
+        console.log("[CareerDay] Player:", {
+            id: player.id,
+            position: player.position,
+            insideMeetingArea: inside
+        });
+
+        if (inside) {
             playerIds.add(player.id);
         }
     }
 
     return playerIds.size;
+}
 }
 
 

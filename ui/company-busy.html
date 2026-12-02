@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Career Day</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="company-busy.css">
+
+</head>
+
+<body>
+
+    <main
+        class="modal-container"
+        id="companyModal"
+        aria-labelledby="busyTitle"
+    >
+
+        <!-- ============================== -->
+        <!-- ВЕРХНЯ ЧАСТИНА ПЛАШКИ -->
+        <!-- ============================== -->
+
+        <header class="modal-header">
+
+            <span class="event-name">
+                Career Day
+            </span>
+
+            <!-- Кнопка закриття -->
+            <button
+                class="close-button"
+                id="closeModalButton"
+                type="button"
+                aria-label="Закрити вікно"
+            >
+                &times;
+            </button>
+
+        </header>
+
+        <!-- Горизонтальна розділювальна лінія -->
+        <hr class="header-divider">
+
+
+        <!-- ============================== -->
+        <!-- ПОВІДОМЛЕННЯ ПРО ЗАЙНЯТІСТЬ -->
+        <!-- ============================== -->
+
+        <section
+            class="message-section"
+            id="messageSection"
+        >
+
+            <!-- Індикатор статусу консультації -->
+            <div class="status-container">
+
+                <span
+                    class="status-indicator"
+                    aria-hidden="true"
+                ></span>
+
+                <span class="status-text">
+                    Консультація триває
+                </span>
+
+            </div>
+
+
+            <!-- Основний заголовок -->
+            <h1
+                class="message-title"
+                id="busyTitle"
+            >
+                Представник компанії наразі зайнятий
+            </h1>
+
+
+            <!-- Опис -->
+            <p class="message-description">
+
+                Поки ви очікуєте, пропонуємо ближче
+                познайомитися з нашою компанією
+
+            </p>
+
+
+            <!-- ========================== -->
+            <!-- КНОПКИ -->
+            <!-- ========================== -->
+
+            <div class="button-container">
+
+                <!-- Переглянути відео -->
+                <button
+                    class="primary-button"
+                    id="watchVideoButton"
+                    type="button"
+                    disabled
+                >
+
+                    <svg
+                        class="play-icon"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                    >
+                        <path d="M5 3L21 12L5 21Z"/>
+                    </svg>
+
+                    <span>
+                        Переглянути відео
+                    </span>
+
+                </button>
+
+
+                <!-- Підійти пізніше -->
+                <button
+                    class="secondary-button"
+                    id="comeLaterButton"
+                    type="button"
+                >
+                    Підійти пізніше
+                </button>
+
+            </div>
+
+
+            <!-- Якщо відео ще не додано -->
+            <p
+                class="video-unavailable"
+                id="videoUnavailableMessage"
+                role="status"
+                hidden
+            >
+                Відеопрезентація наразі недоступна.
+            </p>
+
+        </section>
+
+
+        <!-- ============================== -->
+        <!-- ПЕРЕГЛЯД ВІДЕОПРЕЗЕНТАЦІЇ -->
+        <!-- ============================== -->
+
+        <section
+            class="video-section"
+            id="videoSection"
+            aria-labelledby="videoTitle"
+            hidden
+        >
+
+            <h2
+                class="video-title"
+                id="videoTitle"
+            >
+                Відеопрезентація компанії
+            </h2>
+
+
+            <!-- Контейнер відеоплеєра -->
+            <div
+                class="video-container"
+                id="videoContainer"
+            >
+
+                <!-- Відеоплеєр YouTube -->
+                <iframe
+                    id="youtubePlayer"
+                    class="video-player"
+                    title="Відеопрезентація компанії"
+                    allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+                    allowfullscreen
+                    hidden
+                ></iframe>
+
+
+                <!-- Відеоплеєр MP4 -->
+                <video
+                    id="mp4Player"
+                    class="video-player"
+                    controls
+                    playsinline
+                    preload="none"
+                    hidden
+                >
+                    Ваш браузер не підтримує
+                    відтворення відео.
+                </video>
+
+            </div>
+
+
+            <!-- Повідомлення про помилку -->
+            <p
+                class="error-message"
+                id="videoErrorMessage"
+                role="alert"
+                hidden
+            >
+                Не вдалося завантажити відео.
+                Спробуйте пізніше.
+            </p>
+
+
+            <!-- Кнопки керування відеоплеєром -->
+            <div class="button-container">
+
+                <button
+                    class="secondary-button"
+                    id="backButton"
+                    type="button"
+                >
+                    Назад до повідомлення
+                </button>
+
+                <button
+                    class="primary-button"
+                    id="returnToMapButton"
+                    type="button"
+                >
+                    Повернутися до мапи
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Підключення JavaScript -->
+    <script
+    src="https://play.workadventu.re/iframe_api.js"
+    defer
+    ></script>
+
+    <script
+    src="company-busy.js"
+    defer
+    ></script>
+
+</body>
+
+</html>

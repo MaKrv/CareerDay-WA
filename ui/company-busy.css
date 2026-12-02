@@ -1,0 +1,569 @@
+
+/* ==========================================
+   1. КОЛЬОРОВА ПАЛІТРА
+   ========================================== */
+
+:root {
+    --background: #20252f;
+
+    --title-color: #f2f3f6;
+    --text-color: #becbdd;
+    --header-color: #a4acba;
+
+    --status-color: #efbe67;
+
+    --primary-button: #c2d5e8;
+    --primary-button-hover: #d5e3f0;
+    --primary-button-text: #192330;
+
+    --secondary-button-hover: #2d3440;
+
+    --border-color: #535c6c;
+    --error-color: #e58b8b;
+
+    --video-background: #101319;
+}
+
+
+/* ==========================================
+   2. ЗАГАЛЬНІ НАЛАШТУВАННЯ
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: var(--text-color);
+    background: transparent;
+}
+
+body {
+    overflow: hidden;
+    background: rgba(10, 14, 20, 0.55);
+}
+
+/* Гарантуємо приховування неактивних елементів */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ==========================================
+   3. ОСНОВНИЙ КОНТЕЙНЕР ПЛАШКИ
+   ========================================== */
+
+.modal-container {
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    max-width: none;
+    max-height: 100%;
+
+    margin: 0;
+
+    padding: 24px 32px 28px;
+
+    background: var(--background);
+
+    border: none;
+    border-top: 1px solid var(--border-color);
+
+    /* Заокруглюємо лише верхні кути */
+    border-radius: 18px 18px 0 0;
+
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.2);
+
+    overflow-y: auto;
+
+    animation: slide-up 0.25s ease-out;
+}
+
+
+/* ==========================================
+   4. ВЕРХНЯ ЧАСТИНА ПЛАШКИ
+   ========================================== */
+
+.modal-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+}
+
+.event-name {
+    font-size: 20px;
+    font-weight: 600;
+
+    color: var(--header-color);
+}
+
+
+/* Кнопка закриття */
+
+.close-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+
+    color: var(--header-color);
+
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        color 0.15s ease,
+        background 0.15s ease;
+}
+
+.close-button:hover {
+    color: var(--title-color);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+
+/* Горизонтальна лінія */
+
+.header-divider {
+    width: 100%;
+    height: 1px;
+
+    margin: 16px 0 20px;
+
+    border: none;
+
+    background: var(--border-color);
+}
+
+
+/* ==========================================
+   5. СТАТУС КОНСУЛЬТАЦІЇ
+   ========================================== */
+
+.status-container {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+
+/* Жовта крапка */
+
+.status-indicator {
+    display: inline-block;
+
+    width: 12px;
+    height: 12px;
+
+    flex-shrink: 0;
+
+    background: var(--status-color);
+
+    border-radius: 50%;
+}
+
+
+/* Напис "Консультація триває" */
+
+.status-text {
+    font-size: 17px;
+    font-weight: 400;
+
+    color: var(--status-color);
+}
+
+
+/* ==========================================
+   6. ОСНОВНИЙ ТЕКСТ ПОВІДОМЛЕННЯ
+   ========================================== */
+
+.message-title {
+    margin: 0 0 10px;
+
+    font-size: clamp(20px, 2.2vw, 30px);
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    color: var(--title-color);
+}
+
+.message-description {
+    margin: 0 0 24px;
+
+    font-size: clamp(15px, 1.5vw, 19px);
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: var(--text-color);
+}
+
+
+/* ==========================================
+   7. КОНТЕЙНЕР КНОПОК
+   ========================================== */
+
+.button-container {
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 14px;
+}
+
+
+/* Загальні властивості кнопок */
+
+.primary-button,
+.secondary-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: 12px 20px;
+
+    border-radius: 14px;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+/* ==========================================
+   8. КНОПКА "ПЕРЕГЛЯНУТИ ВІДЕО"
+   ========================================== */
+
+.primary-button {
+    background: var(--primary-button);
+
+    color: var(--primary-button-text);
+
+    border: 1px solid transparent;
+}
+
+.primary-button:hover:not(:disabled) {
+    background: var(--primary-button-hover);
+}
+
+.primary-button:active:not(:disabled) {
+    background: #adc4da;
+}
+
+
+/* Неактивна кнопка, якщо відео відсутнє */
+
+.primary-button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* Іконка відтворення */
+
+.play-icon {
+    width: 20px;
+    height: 20px;
+
+    flex-shrink: 0;
+
+    fill: currentColor;
+}
+
+
+/* ==========================================
+   9. КНОПКА "ПІДІЙТИ ПІЗНІШЕ"
+   ========================================== */
+
+.secondary-button {
+    background: transparent;
+
+    color: var(--title-color);
+
+    border: 1px solid var(--border-color);
+}
+
+.secondary-button:hover {
+    background: var(--secondary-button-hover);
+
+    border-color: var(--header-color);
+}
+
+.secondary-button:active {
+    background: #353d4a;
+}
+
+
+/* Керування кнопками за допомогою клавіатури */
+
+button:focus-visible {
+    outline: 2px solid var(--primary-button);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   10. СЕКЦІЯ ВІДЕОПРЕЗЕНТАЦІЇ
+   ========================================== */
+
+.video-title {
+    margin: 0 0 18px;
+
+    color: var(--title-color);
+
+    font-size: 22px;
+    font-weight: 600;
+}
+
+
+/* Контейнер відеоплеєра */
+
+.video-container {
+    position: relative;
+
+    width: 100%;
+    max-width: 900px;
+
+    aspect-ratio: 16 / 9;
+
+    margin: 0 auto 20px;
+
+    overflow: hidden;
+
+    background: var(--video-background);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+
+/* YouTube та MP4-плеєри */
+
+.video-player {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+
+    background: var(--video-background);
+
+    object-fit: contain;
+}
+
+
+/* ==========================================
+   11. ПОВІДОМЛЕННЯ ПРО ПОМИЛКИ
+   ========================================== */
+
+.video-unavailable {
+    margin: 14px 0 0;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    color: var(--header-color);
+}
+
+.error-message {
+    margin: 0 0 16px;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    color: var(--error-color);
+}
+
+
+/* ==========================================
+   12. АНІМАЦІЯ ПОЯВИ ПЛАШКИ
+   ========================================== */
+
+@keyframes slide-up {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+
+/* Враховуємо налаштування анімацій користувача */
+
+@media (prefers-reduced-motion: reduce) {
+    .modal-container {
+        animation: none;
+    }
+
+    button {
+        transition: none;
+    }
+}
+
+
+/* ==========================================
+   13. АДАПТАЦІЯ ПІД НОУТБУКИ
+   ========================================== */
+
+@media (max-width: 1200px) {
+
+    .modal-container {
+        padding: 20px 24px 24px;
+    }
+
+    .event-name {
+        font-size: 18px;
+    }
+
+    .message-title {
+        font-size: 24px;
+    }
+
+    .message-description {
+        font-size: 17px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        font-size: 16px;
+    }
+}
+
+
+/* ==========================================
+   14. АДАПТАЦІЯ ПІД ПЛАНШЕТИ
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .modal-container {
+        padding: 16px 20px 20px;
+
+        border-radius: 14px 14px 0 0;
+    }
+
+    .event-name {
+        font-size: 16px;
+    }
+
+    .header-divider {
+        margin: 12px 0 16px;
+    }
+
+    .status-text {
+        font-size: 15px;
+    }
+
+    .status-indicator {
+        width: 10px;
+        height: 10px;
+    }
+
+    .message-title {
+        font-size: 21px;
+    }
+
+    .message-description {
+        font-size: 15px;
+
+        margin-bottom: 20px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        min-height: 44px;
+
+        font-size: 15px;
+
+        border-radius: 10px;
+    }
+
+    .button-container {
+        gap: 10px;
+    }
+
+    .video-title {
+        font-size: 18px;
+    }
+}
+
+
+/* Адаптація до невеликої висоти вікна */
+
+@media (max-height: 600px) {
+
+    .modal-container {
+        padding-top: 14px;
+        padding-bottom: 16px;
+    }
+
+    .header-divider {
+        margin: 10px 0 14px;
+    }
+
+    .message-description {
+        margin-bottom: 16px;
+    }
+
+    .video-container {
+        max-width: min(900px, 60vh * 16 / 9);
+    }
+}
+
+

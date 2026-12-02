@@ -8,23 +8,5 @@
         "maxUsers": 2,
         "videoType": "youtube",
         "videoUrl": "https://www.youtube.com/embed/VIDEO_ID_1"
-    },
-    {
-        "id": "partner02",
-        "name": "Partner 2",
-        "meetingArea": "partner02_meeting",
-        "deskArea": "partner02_desk",
-        "maxUsers": 2,
-        "videoType": "youtube",
-        "videoUrl": "https://www.youtube.com/embed/VIDEO_ID_2"
-    },
-    {
-        "id": "partner03",
-        "name": "Partner 3",
-        "meetingArea": "partner03_meeting",
-        "deskArea": "partner03_desk",
-        "maxUsers": 2,
-        "videoType": "mp4",
-        "videoUrl": "https://example.com/presentation.mp4"
     }
 ]

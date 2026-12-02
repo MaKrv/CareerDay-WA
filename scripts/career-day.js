@@ -161,6 +161,8 @@ async function openBusyPanel(company, state) {
     try {
 
         const url = new URL(panelUrl);
+        
+        url.searchParams.set("v", "2");
 
         // Передаємо ID відповідної компанії.
         url.searchParams.set(

@@ -161,7 +161,7 @@ async function openBusyPanel(company, state) {
     try {
 
         const url = new URL(panelUrl);
-        
+
         url.searchParams.set("v", "2");
 
         // Передаємо ID відповідної компанії.
@@ -188,8 +188,8 @@ async function openBusyPanel(company, state) {
             },
 
             size: {
-                width: "100vw",
-                height: "100vh"
+                width: "60vw",
+                height: "45vh"
             },
 
             margin: {

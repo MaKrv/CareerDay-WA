@@ -189,7 +189,7 @@ async function openBusyPanel(company, state) {
 
             size: {
                 width: "60vw",
-                height: "45vh"
+                height: "32vh"
             },
 
             margin: {

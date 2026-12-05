@@ -1,0 +1,12 @@
+
+[
+    {
+        "id": "nda",
+        "name": "NDA",
+        "meetingArea": "nda_meeting",
+        "deskArea": "nda_desk",
+        "maxUsers": 2,
+        "videoType": "youtube",
+        "videoUrl": "https://www.youtube.com/embed/VIDEO_ID_1"
+    }
+]

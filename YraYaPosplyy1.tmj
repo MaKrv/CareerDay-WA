@@ -31102,8 +31102,17 @@
          "tilewidth":32
         }, 
         {
+         "columns":33,
          "firstgid":24951,
-         "source":"tilesets\/WA_partners2.tsx"
+         "image":"tilesets\/WA_partners2.png",
+         "imageheight":1080,
+         "imagewidth":1080,
+         "margin":0,
+         "name":"WA_partners2",
+         "spacing":0,
+         "tilecount":1089,
+         "tileheight":32,
+         "tilewidth":32
         }],
  "tilewidth":32,
  "type":"map",

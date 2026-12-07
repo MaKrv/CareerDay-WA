@@ -598,3 +598,66 @@ button:focus-visible {
 }
 
 
+/* ==========================================
+   15. КОМПАКТНА ПЛАШКА БЕЗ ВІДЕО
+   ========================================== */
+
+/* Прибираємо кнопку відео та повідомлення
+   про його недоступність */
+
+#watchVideoButton,
+#videoUnavailableMessage {
+    display: none !important;
+}
+
+
+/* Контейнер кнопки */
+
+.message-section .button-container {
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 0;
+}
+
+
+/* Кнопка "Підійти пізніше" */
+
+#comeLaterButton {
+    width: 100%;
+    min-height: 48px;
+
+    flex: none;
+
+    padding: 12px 20px;
+
+    background: transparent;
+
+    color: var(--title-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#comeLaterButton:hover {
+    background: var(--secondary-button-hover);
+
+    border-color: var(--header-color);
+}
+
+#comeLaterButton:active {
+    background: #353d4a;
+}
+
+
+/* Зменшуємо відступ після опису */
+
+.message-description {
+    margin-bottom: 20px;
+}

@@ -34,5 +34,48 @@
         "meetingArea": "fr_meeting",
         "deskArea": "fr_desk",
         "maxUsers": 2
+    },
+        {
+        "id": "uz",
+        "name": "UZ",
+        "meetingArea": "uz_meeting",
+        "deskArea": "uz_desk",
+        "maxUsers": 2
+    },
+    {
+        "id": "lftx",
+        "name": "LFTX",
+        "meetingArea": "lftx_meeting",
+        "deskArea": "lftx_desk",
+        "maxUsers": 2
+    },
+    {
+        "id": "btry",
+        "name": "BTRY",
+        "meetingArea": "btry_meeting",
+        "deskArea": "btry_desk",
+        "maxUsers": 2
+    },
+    {
+        "id": "pryt",
+        "name": "PRYT",
+        "meetingArea": "pryt_meeting",
+        "deskArea": "pryt_desk",
+        "maxUsers": 2
+    },
+    {
+        "id": "air",
+        "name": "AIR",
+        "meetingArea": "air_meeting",
+        "deskArea": "air_desk",
+        "maxUsers": 2
+    },
+    {
+        "id": "ogstu",
+        "name": "OGSTU",
+        "meetingArea": "ogstu_meeting",
+        "deskArea": "ogstu_desk",
+        "maxUsers": 2
     }
+    
 ]

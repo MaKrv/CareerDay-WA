@@ -34,5 +34,12 @@
         "meetingArea": "lab_meeting",
         "deskArea": "lab_desk",
         "maxUsers": 2
+    },
+        {
+        "id": "fr",
+        "name": "FR",
+        "meetingArea": "fr_meeting",
+        "deskArea": "fr_desk",
+        "maxUsers": 2
     }
 ]

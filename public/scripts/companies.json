@@ -1,13 +1,6 @@
 
 [
     {
-        "id": "nda",
-        "name": "NDA",
-        "meetingArea": "nda_meeting",
-        "deskArea": "nda_desk",
-        "maxUsers": 2
-    },
-    {
         "id": "gch",
         "name": "GCH",
         "meetingArea": "gch_meeting",

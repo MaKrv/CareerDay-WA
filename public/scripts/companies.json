@@ -5,8 +5,34 @@
         "name": "NDA",
         "meetingArea": "nda_meeting",
         "deskArea": "nda_desk",
-        "maxUsers": 2,
-        "videoType": "youtube",
-        "videoUrl": "https://www.youtube.com/embed/VIDEO_ID_1"
+        "maxUsers": 2
+    }
+    {
+        "id": "gch",
+        "name": "GCH",
+        "meetingArea": "gch_meeting",
+        "deskArea": "gch_desk",
+        "maxUsers": 2
+    }
+    {
+        "id": "prog",
+        "name": "PROG",
+        "meetingArea": "prog_meeting",
+        "deskArea": "prog_desk",
+        "maxUsers": 2
+    }
+    {
+        "id": "vodafone",
+        "name": "VODAFONE",
+        "meetingArea": "vodafone_meeting",
+        "deskArea": "vodafone_desk",
+        "maxUsers": 2
+    }
+    {
+        "id": "lab",
+        "name": "LAB",
+        "meetingArea": "lab_meeting",
+        "deskArea": "lab_desk",
+        "maxUsers": 2
     }
 ]
